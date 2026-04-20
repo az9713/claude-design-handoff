@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.env*
+
+# Local scratch folder literally named ".ignore" — don't ship.
+.ignore/
+
+# Original design handoff bundle — kept locally, not shipped to GitHub.
+_design_source
+
+# Large source video (replaced by the compressed copy next to it).
+docs/animated_web_site_by_cc.mp4
+
+# Misc
+.DS_Store
+Thumbs.db
